@@ -47,6 +47,6 @@ An **Informatics Engineering** undergraduate student with a focus on low-level s
 ## 🌐 Contact & Links
 
 - **GitHub:** [albnywrld](https://github.com/albnywrld)
-- **Instagram:** [@albnyarf](https://www.instagram.com/albnyarf) • [@glaticoo](https://www.instagram.com/glaticoo)
+- **Instagram:** [@albnyarf](https://www.instagram.com/albnyarf) • [@glctco](https://www.instagram.com/glctco)
 - **TikTok:** [@losglctcoss](https://www.tiktok.com/@losglctcoss)
 - **Spotify:** [Spotify Profile](https://open.spotify.com/user/31gzyd7rbejvdglnfmxrt3q7usfq)
