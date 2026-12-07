@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Albany (albanyyy)
 
-> *"no risk, no road glide"*
+> *"Protect your peace"*
 
 An **Informatics Engineering** undergraduate student with a focus on low-level systems programming, operating system architecture, computer networks, database management, and artificial intelligence (AI) exploration.
 
